@@ -1,0 +1,7 @@
+aiohttp
+loguru
+tqdm
+transformers
+numpy
+sentencepiece
+protobuf
